@@ -167,25 +167,27 @@
   </h3>
 <div class="contact-page">
   <div class="contact-info_">
-    <p class="mail"><strong>Email:</strong> <a href="jayalakshmisivaprakasam06@gmail.com"></a>mekalasivaprakasam5@gmail.com</p>
+      <p class="mail"><strong>Email:</strong> <a href="mailto:jayalakshmisivaprakasam06@gmail.com">jayalakshmisivaprakasam06@gmail.com</a></p>
     <p class="phone"><strong>Phone:</strong> +91 74183 84824</p>
     <p class="linkedin"><strong>LinkedIn:</strong> <a class="linkedin" href=" https://www.linkedin.com/in/jayalakshmi-s-28587b2a2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">My_LinkedIn</a></p>
     <p class="github"><strong>GitHub:</strong> <a class="github" href="https://github.com/Jayalakshmi-art" target="_blank">My_GitHub</a></p>
   </div>
- 
-  <div class="contact-form">
+  <form id="contactForm" class="contact-form" action="http://localhost:3000/send" method="POST">
     <div class="names">
-      <p class="firstname_">First Name</p>
-      <p class="lastname_">Last Name</p>
+      <label class="firstname_" for="firstName">First Name</label>
+      <label class="lastname_" for="lastName">Last Name</label>
     </div>
-      <div class="names">
-        <input type="text" class="firstname">
-        <input type="text" class="lastname">
-      </div>
-      <p class="mail_">Email</p>
-      <input type="email" class="_mail"><br>
-      <button class="button_send">To connect</button>
-  </div>
+    <div class="names">
+      <input id="firstName" name="firstName" type="text" class="firstname" required>
+      <input id="lastName" name="lastName" type="text" class="lastname">
+    </div>
+    <label class="mail_" for="email">Email</label>
+    <input id="email" name="email" type="email" class="_mail" required>
+    <label class="message_" for="message">Message</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+    <button type="submit" class="button_send">Send</button>
+    <p id="formStatus" style="display:none;margin-top:8px;"></p>
+  </form>
    </div>
     <footer>
   <p>© 2026 Jayalakshmi | All Rights Reserved</p>
